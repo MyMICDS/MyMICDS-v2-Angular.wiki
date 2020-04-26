@@ -1,4 +1,4 @@
-This guide will be for Windows users. Go [here](./on_linux.md) for linux users.
+This guide will be for Windows users. Go [here](./Setting-Up-The-Dev-Environment-(On-Linux)) for linux users.
 
 
 ## Installing Node.js, NVM, Angular, and Global Packages
