@@ -1,5 +1,3 @@
-# Setting up the Development Environment
-
 This guide will be for Windows users. Go [here](./on_linux.md) for linux users.
 
 
