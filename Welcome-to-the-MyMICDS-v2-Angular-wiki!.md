@@ -1,5 +1,3 @@
-# Welcome to the MyMICDS-v2-Angular wiki!
-
 ### Table of Contents
 - #### [Section 1](./Setting-Up-The-Development-Environment): Setting up the Frontend Development Environment
 - #### [Section 2](./The-Frontend-Structure): The Structure of the Frontend
