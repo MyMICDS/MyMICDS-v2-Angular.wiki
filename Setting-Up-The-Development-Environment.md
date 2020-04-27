@@ -45,7 +45,7 @@ You should now have **both** a `_config.example.scss` file and a `_config.scss` 
 
 Run the following commands in the `MyMICDS-v2-Angular` repository to download packages and compile:
 ```
-$ npm ci
+$ npm i
 $ npm start
 ```
 
