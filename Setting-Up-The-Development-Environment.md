@@ -1,6 +1,5 @@
 This guide will be for Windows users. Go [here](./Setting-Up-The-Dev-Environment-(On-Linux)) for linux users.
 
-
 ## Installing Node.js, Angular, and Global Packages
 
 #### Node.js
@@ -38,4 +37,16 @@ Parent Folder
 
 ## Config Files
 
+Go to `MyMICDS-v2-Angular/src/styles`. Copy the file `_config.example.scss` in the same folder, and rename it to `_config.scss`.
+
+You should now have **both** a `_config.example.scss` file and a `_config.scss` within the `MyMICDS-v2-Angular/src/styles` folder.
+
 ## Compiling
+
+Type in the following to install dependencies and run for development:
+```
+$ npm ci
+$ npm start
+```
+
+Using your preferred browser go to `http://localhost:4200`. 
