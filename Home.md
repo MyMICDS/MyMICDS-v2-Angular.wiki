@@ -1,3 +1,7 @@
+There are multiple Repositories used in Development: `MyMICDS-v2`, `MyMICDS-v2-Angular`, and `MyMICDS-SDK`. `MyMICDS-v2` is the backend, `MyMICDS-v2-Angular` is the frontend, `MyMICDS-SDK` is used for helping the frontend communicate with the backend. 
+
+
+
 ### Table of Contents
 - #### [Section 1](./Setting-Up-The-Development-Environment): Setting up the Frontend Development Environment
 - #### [Section 2](./The-Frontend-Structure): The Structure of the Frontend
