@@ -1,6 +1,6 @@
 There are multiple Repositories used in Development: `MyMICDS-v2`, `MyMICDS-v2-Angular`, and `MyMICDS-SDK`. `MyMICDS-v2` is the backend, `MyMICDS-v2-Angular` is the frontend, `MyMICDS-SDK` is used for helping the frontend communicate with the backend. 
 
-This wiki is made specifically for the frontend: `MyMICDS-v2-Angular`. Go [here]() for the `MyMICDS-v2` wiki.
+This wiki is made specifically for the frontend: `MyMICDS-v2-Angular`. Go [here](https://github.com/MyMICDS/MyMICDS-v2/wiki) for the `MyMICDS-v2` wiki.
 
 
 ### Table of Contents
