@@ -1,5 +1,15 @@
 Penguin Gang Rise Up! `sudo rise-up`
 
+This guide is for ubuntu and systems that use aptitude.
+
+## Downloading & Installing node, nvm, and Angular
+
+The following commands will install node, nvm and other required packages
+
+```
+sudo apt-get install gcc g++ git
+```
+
 ## Gitting the Repository
 
 Use your preferred Github Client (CLI, Github Desktop, Gitkraken) to download the MyMICDS respositories.
@@ -26,4 +36,4 @@ $ npm i
 $ npm start
 ```
 
-Using your preferred browser go to `http://localhost:4200`. 
+Using your preferred browser go to `http://localhost:4200`.
