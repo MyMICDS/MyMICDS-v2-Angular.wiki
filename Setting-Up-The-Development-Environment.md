@@ -27,7 +27,7 @@ While your installing packages, ensure you install windows build tools using:
 
 Use your preferred Github Client (CLI, Github Desktop, Gitkraken) to download the MyMICDS respositories.
 
-Ensure you have all three repos `MyMICDS-v2-Angular`, `MyMICDS-SDK`, and `MyMICDS-v2` installed to the same folder. Your Hierarchy should look like this:
+Ensure you have all three repos `MyMICDS-v2-Angular`, `MyMICDS-SDK`, and `MyMICDS-v2` installed to the same folder. Your hierarchy should look like this:
 ```
 Parent Folder
 |-- MyMICDS-v2-Angular
