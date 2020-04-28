@@ -2,6 +2,10 @@
 ## Feature and Design Principles 
 MyMICDS was designed with a couple of ideas in mind to keep the website as stress free and low maintenance in order to ensure the website can run without constant maintenance. Because of this there are a few principles to keep in mind when considering new features.
 
+#### Automation
+Any features should generally be able to work without any regular, active maintenance. Some exceptions to this are April Fools.
+
+#### 
 
 ## Programming Principles
 
