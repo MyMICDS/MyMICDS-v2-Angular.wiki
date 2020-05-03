@@ -20,6 +20,7 @@ While your installing packages, ensure you install windows build tools using:
 
 `npm install -g windows-build-tools`.
 
+**If your running on linux, install `gcc`, `g++`, `gyp`, and `build-essential`**
 
 ## Gitting the Repository
 
