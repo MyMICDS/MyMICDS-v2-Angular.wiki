@@ -1,5 +1,3 @@
-This guide will be for Windows users. Go [here](./Setting-Up-The-Dev-Environment-(On-Linux)) for linux users.
-
 ## Installing Node.js, Angular, and Global Packages
 
 #### Node.js
