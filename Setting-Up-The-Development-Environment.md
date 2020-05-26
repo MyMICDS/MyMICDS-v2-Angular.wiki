@@ -13,12 +13,12 @@ Once Node is installed, we can install angular using the Node Package Manager or
 
 Open up a command line and run the following:
 
-`npm install -g @angular/cli`. 
+`$ npm install -g @angular/cli`. 
 
 
 While your installing packages, ensure you install windows build tools using: 
 
-`npm install -g windows-build-tools`.
+`$ npm install -g windows-build-tools`.
 
 **If you're running on linux, install `gcc`, `g++`, `gyp`, and `build-essential`**
 
