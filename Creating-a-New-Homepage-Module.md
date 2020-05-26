@@ -13,4 +13,6 @@ If your module takes input from the parent component and/or uses the `@Input` de
 
 Finally, add the module as an option on the home page by editing `/src/app/components/modules/module-config.ts` in the `MyMICDS-v2-Angular` repository. 
 
+If you are not using an icon from the 
+
 TODO add code examples from spec.
