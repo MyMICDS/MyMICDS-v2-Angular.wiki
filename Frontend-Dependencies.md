@@ -7,7 +7,7 @@
 [Typescript](https://www.typescriptlang.org/) is an open source Programming language built off of Javascript, providing features that Javascript does it not. It can be thought of as a modded version of Javascript that is compiled down to Javascript to run in the browser.
 
 ### Font Awesome Icons
-[Font Awesome](https://fontawesome.com/) is the icon set we use. We actually use the [Font Awesome Angular Component](https://github.com/FortAwesome/angular-fontawesome).
+[Font Awesome](https://fontawesome.com/) is the icon set we use. We actually use the [Font Awesome Angular Component](https://github.com/FortAwesome/angular-fontawesome) to provide more compatability with angular. 
 
 ### Homepage
 
