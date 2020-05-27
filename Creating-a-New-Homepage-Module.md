@@ -21,7 +21,7 @@ export class WeatherComponent implements OnInit, OnDestroy {
 ```
 
 ## SDK
-After Creating a new module, you'll need to register it in the `MyMICDS-SDK` repository. You can learn more about making changes to the SDK [here](./Editing-the-SDK). You'll add it to the `MyMICDSModuleType` enum in `/src/libs/modules.ts`
+After Creating a new module, you'll need to register it in the `MyMICDS-SDK` repository. You can learn more about making changes to the SDK [here](https://github.com/MyMICDS/MyMICDS-SDK/wiki/Editing-the-SDK). You'll add it to the `MyMICDSModuleType` enum in `/src/libs/modules.ts`
 
 ## Backend
 If your module takes input from the parent component and/or uses the `@Input` decorator, you'll have to register that in the `MyMICDS-v2` Repository under `/src/libs/modules.ts`.
