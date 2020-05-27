@@ -4,7 +4,7 @@
 
 Go to the official [Node.js Website](https://nodejs.org/en/) and download the recommended version. Run the installer.
 
-Once it's done, open up Powershell of Command Prompt and run `node -v` and `npm -v`, if you get a version number (they'll be different) on both of them, you're all good to go. If not, try restarting your PC. 
+Once it's done, open up Powershell or Command Prompt and run `node -v` and `npm -v`, if you get a version number (they'll be different) on both of them, you're all good to go. If not, try restarting your PC. 
 
 #### Global Packages
 
