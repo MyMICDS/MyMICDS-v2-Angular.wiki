@@ -56,8 +56,18 @@ Something like:
 
 is much more useful. This is not something that comes easily, but its good practice to start trying sooner rather than later.
 
-## Linter
-Linters help with both of these. They check for formatting inconsistencies. MyMICDS.net uses linters to [TODO FINISH]
-
-
 [Clean Code](https://www.amazon.com/Clean-Code-Handbook-Software-Craftsmanship/dp/0132350882) is a great book on how to achieve consistent readable code, but it isn't a must read unless you plan on making programming a career.
+
+## Linting
+Linters help with maintaining this consistency. Using a predefined set of style and code quality rules, they automatically filter through a codebase and point out code that breaks these rules. The MyMICDS Angular repository uses [TSLint](https://github.com/palantir/tslint) with some special [Angular-specific rules](https://github.com/MyMICDS/MyMICDS-v2-Angular/blob/master/tslint.json#L96) to keep our code clean.
+
+### Running TSLint
+From the command line, run either `npm run lint` or `ng lint`. If TSLint finds any code that breaks a rule, it will display the offending line and file, including the rule it broke.
+
+Some rules are automatically fixable, in which case you can add `--fix` to your command.
+
+### Editor Plugins
+You will quickly learn that manually running lint commands is kind of a pain and easy to forget to do. Instead of this, most programmers install plugins in their editor of choice that highlight violating code directly in the editor and often provide auto-fixing tools.
+- Atom: [`linter-tslint`](https://atom.io/packages/linter-tslint)
+- VSCode: [TSLint](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-typescript-tslint-plugin)
+- WebStorm: Included by default ([instructions for enabling](https://www.jetbrains.com/help/webstorm/using-tslint-code-quality-tool.html#))
