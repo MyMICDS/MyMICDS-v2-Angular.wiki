@@ -5,9 +5,9 @@ There are multiple Repositories used in Development: `MyMICDS-v2`, `MyMICDS-v2-A
 This wiki is made specifically for the frontend: `MyMICDS-v2-Angular`.
 
 ### MyMICDS Documentation:
-- #### [`MyMICDS-v2`](https://github.com/MyMICDS/MyMICDS-SDK/wiki)
+- #### [`MyMICDS-v2`](https://github.com/MyMICDS/MyMICDS-v2/wiki)
 - #### [`MyMICDS-v2-Angular`](https://github.com/MyMICDS/MyMICDS-v2-Angular/wiki) (You Are Here)
-- #### [`MyMICDS-SDK`](https://github.com/MyMICDS/MyMICDS-v2/wiki) 
+- #### [`MyMICDS-SDK`](https://github.com/MyMICDS/MyMICDS-SDK/wiki) 
 
 
 ### Table of Contents
