@@ -36,7 +36,13 @@ function doMoreStuff()
 It is inconsistent. While this is a relatively harmless example on its own, these inconsistencies can build up into creating a spaghetti code base. Also consider the way I named the functions. I didn't name the second function `do_more_stuff` or `DoMoreStuff` because it would have been inconsistent naming. 
 
 #### Readability
-Code should readable, the variable names should be fairly easy to understand to anyone reading the code (including you 3 months later), and the purpose for everything should be understandable. Use comments to help people understand why things are done the way they are, not what they do. For instance, instead of commenting:
+Code should readable, the variable names should be fairly easy to understand to anyone reading the code (including you 3 months later), and the purpose for everything should be understandable. 
+
+The first way that you can help create readable code is by properly naming variables and functions. For instance, it is more useful to use verbs in functions that nouns. ``registerAccount()`` is more descriptive  than ``accountRegistration``. 
+
+[This](https://blog.logrocket.com/12-tips-for-writing-clean-and-scalable-javascript-3ffe30abfe20/) blog post is a good read about writing clean JavaScript.
+
+Use comments to help people understand why things are done the way they are, not what they do. For instance, instead of commenting:
 
 ```typescript
 // Set x to 1
