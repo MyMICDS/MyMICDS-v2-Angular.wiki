@@ -17,6 +17,9 @@ The progress chart on the homepage is created using Chart.js. Chart.js is meant 
 #### Gridster
 Gridster creates the drag and drop function of the homepage modules.
 
+#### Trianglify
+Trianglify is the triangle art generator. 
+
 ## APIs
 APIs are ways to programmatically communicate with other web resources. MyMICDS uses a couple of different third-party APIs.
 
