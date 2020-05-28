@@ -12,14 +12,16 @@
 ### Homepage
 
 #### Chart.js
+The progress chart on the homepage is created using Chart.js. Chart.js is meant for data visualization, but we've used it to create the homepage progress chart, which is really a pie-chart that gets recalculated every second. 
 
 #### Gridster
+Gridster creates the drag and drop function of the homepage modules.
 
 ## APIs
 APIs are ways to programmatically communicate with other web resources. MyMICDS uses a couple of different third-party APIs.
 
 ### Twitter
+We use the Twitter API in the Twitter homepage module.
 
 ### Dark Sky (soon to be replaced)
-
-### 
+Our weather info comes from the Dark Sky API, however, they were acquired by Apple recently and will shutdown the API soon, so a replacement will need to be found. 
