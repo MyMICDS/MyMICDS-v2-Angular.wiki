@@ -18,7 +18,7 @@ Ensure that if you do a thing a certain way, you do it consistently throughout t
 
 For instance, if I write my functions like this in 99% of my codebase:
 
-```
+```typescript
 function doSomething() {
     // do stuff here
 }
@@ -26,7 +26,7 @@ function doSomething() {
 
 and I then write this:
 
-``` 
+```typescript
 function doMoreStuff()
 {
     // do stuff here
@@ -38,13 +38,13 @@ It is inconsistent. While this is a relatively harmless example on its own, thes
 #### Readability
 Code should readable, the variable names should be fairly easy to understand to anyone reading the code (including you 3 months later), and the purpose for everything should be understandable. Use comments to help people understand why things are done the way they are, not what they do. For instance, instead of commenting:
 
-```
+```typescript
 // Set x to 1
 ```
 
 Something like:
 
-```
+```typescript
 // Skip the first item, which is empty
 ```
 
